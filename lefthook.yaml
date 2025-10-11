@@ -1,0 +1,33 @@
+commit-msg:
+  commands:
+    commitlint:
+      run: pnpm commitlint --edit {1}
+
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      glob: "*.{css,html,ts,js,json,md,mdx,svelte,yaml}"
+      run: pnpm prettier --write {staged_files}
+      stage_fixed: true
+    lint:
+      glob: "*.{svelte,ts}"
+      run: pnpm eslint {staged_files}
+      stage_fixed: true
+    test:
+      glob: "*.{svelte,ts}"
+      run: pnpm vitest related --run --passWithNoTests {staged_files}
+    check:
+      run: pnpm run check
+
+pre-push:
+  parallel: true
+  commands:
+    test:
+      run: pnpm run test:ci
+    format:
+      run: pnpm run format
+    lint:
+      run: pnpm run lint
+    build:
+      run: pnpm run build

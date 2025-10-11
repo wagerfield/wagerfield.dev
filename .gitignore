@@ -1,0 +1,13 @@
+# Dependencies
+node_modules
+
+# Output
+.svelte-kit
+.vercel
+
+# Env
+.env*
+!.env.example
+
+# OS
+.DS_Store
