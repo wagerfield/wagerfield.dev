@@ -1,7 +1,5 @@
 # `wagerfield.dev`
 
-## Getting Started
-
 ```sh
 # run development server
 pnpm run dev
