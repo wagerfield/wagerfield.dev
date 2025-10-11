@@ -4,6 +4,7 @@ node_modules
 # Output
 .svelte-kit
 .vercel
+.turbo
 
 # Env
 .env*
