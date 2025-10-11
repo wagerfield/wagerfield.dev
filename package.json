@@ -18,10 +18,6 @@
 		"test:ui": "vitest --ui",
 		"test": "vitest"
 	},
-	"engines": {
-		"node": "22.x",
-		"pnpm": "10.x"
-	},
 	"commitlint": {
 		"extends": [
 			"@commitlint/config-conventional"
