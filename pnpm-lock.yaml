@@ -47,6 +47,9 @@ importers:
       '@vitest/ui':
         specifier: 3.2.4
         version: 3.2.4(vitest@3.2.4)
+      clsx:
+        specifier: 2.1.1
+        version: 2.1.1
       eslint:
         specifier: 9.37.0
         version: 9.37.0(jiti@2.6.1)
