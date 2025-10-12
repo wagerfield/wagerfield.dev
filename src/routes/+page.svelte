@@ -8,7 +8,7 @@
 </script>
 
 <main class="prose prose-neutral container mx-auto">
-	<Heading tag="h1">Geist Sans</Heading>
+	<Heading tag="h1">Hey 👋</Heading>
 
 	{#each paragraphs as paragraph, index (index)}
 		<p>{paragraph}</p>
