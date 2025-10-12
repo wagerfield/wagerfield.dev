@@ -23,11 +23,11 @@ pre-commit:
 pre-push:
   parallel: true
   commands:
-    test:
-      run: pnpm run test:ci
     format:
       run: pnpm run format
     lint:
       run: pnpm run lint
+    test:
+      run: pnpm run test:ci
     build:
-      run: pnpm run build
+      run: pnpm turbo build
