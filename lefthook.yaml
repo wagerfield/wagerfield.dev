@@ -7,27 +7,14 @@ pre-commit:
   parallel: true
   commands:
     format:
-      glob: "*.{css,html,ts,js,json,md,mdx,svelte,yaml}"
+      glob: "*.{astro,css,html,json,md,mdx,ts,tsx,yaml}"
       run: pnpm prettier --write {staged_files}
       stage_fixed: true
-    lint:
-      glob: "*.{svelte,ts}"
-      run: pnpm eslint {staged_files}
-      stage_fixed: true
-    test:
-      glob: "*.{svelte,ts}"
-      run: pnpm vitest related --run --passWithNoTests {staged_files}
-    check:
-      run: pnpm run check
 
 pre-push:
   parallel: true
   commands:
     format:
       run: pnpm run format
-    lint:
-      run: pnpm run lint
-    test:
-      run: pnpm run test:ci
     build:
-      run: pnpm turbo build
+      run: pnpm run build

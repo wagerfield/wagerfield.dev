@@ -29,6 +29,6 @@ vercel link
 ## Inspiration
 
 - [Geist Design System - Vercel](https://vercel.com/geist/)
-- [Geist Design System - Svelte](https://geist.shyakadavis.me/)
 - [Geist Font](https://vercel.com/font)
 - [Cursor Blog](https://cursor.com/blog/)
+- [Blackbox AI](https://www.blackbox.ai/)

@@ -1,12 +1,12 @@
 {
 	"semi": false,
 	"useTabs": true,
-	"plugins": ["prettier-plugin-svelte"],
+	"plugins": ["prettier-plugin-astro"],
 	"overrides": [
 		{
-			"files": "*.svelte",
+			"files": "*.astro",
 			"options": {
-				"parser": "svelte"
+				"parser": "astro"
 			}
 		}
 	]

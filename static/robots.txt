@@ -1,3 +1,0 @@
-# allow crawling everything
-User-agent: *
-Disallow:
