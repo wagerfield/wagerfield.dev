@@ -1,28 +1,77 @@
 ---
-import Welcome from "../components/Welcome.astro"
+import { Font } from "astro:assets"
+import Footer from "../components/Footer.astro"
+import Header from "../components/Header.astro"
+import "../styles/global.css"
+
+interface Props {
+	title?: string
+	siteName?: string
+	description?: string
+	keywords?: string[]
+	baseUrl?: string
+}
+
+const {
+	title = "Matthew Wagerfield",
+	siteName = "Matthew Wagerfield",
+	description = "Full-stack engineer",
+	keywords = ["Full-stack", "Engineer", "TypeScript", "AI"],
+	baseUrl = "https://wagerfield.dev",
+} = Astro.props
+
+const getUrl = (path: string) => `${baseUrl}/${path}`
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 	<head>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="generator" content={Astro.generator} />
+
+		<title>{title}</title>
+		<meta name="title" content={title} />
+		<meta name="description" content={description} />
+		<meta name="keywords" content={keywords.join(", ")} />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="robots" content="index, follow" />
+		<link rel="canonical" href={baseUrl} />
+
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>wagerfield</title>
+
+		<Font cssVariable="--font-sans" />
+		<Font cssVariable="--font-mono" />
+
+		<link rel="manifest" href="/manifest.json" />
+		<meta name="theme-color" content="#FFFFFF" />
+		<meta name="mobile-web-app-capable" content="yes" />
+
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content={baseUrl} />
+		<meta property="og:title" content={title} />
+		<meta property="og:site_name" content={siteName} />
+		<meta property="og:description" content={description} />
+		<meta property="og:image" content={getUrl("og.jpg")} />
+
+		<meta name="twitter:url" content={baseUrl} />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={getUrl("twitter.jpg")} />
+		<meta name="twitter:card" content="summary_large_image" />
+
+		<meta name="apple-mobile-web-app-title" content={title} />
+		<meta name="apple-mobile-web-app-status-bar-style" content="black" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+		<link rel="dns-prefetch" href="//analytics.google.com" />
 	</head>
-	<body>
-		<Welcome />
+	<body class="min-w-fit min-h-screen font-sans">
+		<a href="#main" class="skip-link">Skip to main content</a>
+		<Header />
 		<slot />
+		<Footer />
 	</body>
 </html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>

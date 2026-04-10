@@ -4,7 +4,9 @@
 		"commitlint",
 		"esbuild",
 		"lefthook",
+		"vercel",
 		"vitest",
-		"wagerfield"
+		"wagerfield",
+		"Yazi"
 	]
 }
