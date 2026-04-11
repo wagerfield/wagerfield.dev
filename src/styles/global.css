@@ -1,1 +1,46 @@
 @import "tailwindcss";
+
+@theme {
+	--font-*: initial;
+	--font-sans: Geist Sans, ui-sans-serif, system-ui, sans-serif;
+	--font-mono: Geist Mono, ui-monospace, monospace;
+}
+
+@layer base {
+	@font-face {
+		font-family: Geist Sans;
+		font-weight: 100 900;
+		font-style: normal;
+		font-display: block;
+		src: url("/fonts/geist-sans-normal.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: Geist Sans;
+		font-weight: 100 900;
+		font-style: italic;
+		font-display: block;
+		src: url("/fonts/geist-sans-italic.woff2") format("woff2");
+	}
+
+	@font-face {
+		font-family: Geist Mono;
+		font-weight: 100 900;
+		font-style: normal;
+		font-display: block;
+		src: url("/fonts/geist-mono-normal.woff2") format("woff2");
+	}
+
+	html,
+	body {
+		text-rendering: optimizeLegibility;
+
+		text-size-adjust: 100%;
+		-moz-text-size-adjust: 100%;
+
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+
+		font-feature-settings: "liga" 1;
+	}
+}

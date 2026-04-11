@@ -1,0 +1,30 @@
+{
+	"name": "Matthew Wagerfield",
+	"short_name": "wagerfield",
+	"description": "Full-stack engineer",
+	"start_url": "/",
+	"scope": "/",
+	"lang": "en",
+	"display": "standalone",
+	"theme_color": "#FFFFFF",
+	"background_color": "#FFFFFF",
+	"categories": ["portfolio", "personal"],
+	"icons": [
+		{
+			"src": "/icons/icon-192.png",
+			"type": "image/png",
+			"sizes": "192x192"
+		},
+		{
+			"src": "/icons/icon-512.png",
+			"type": "image/png",
+			"sizes": "512x512"
+		},
+		{
+			"src": "/icons/icon-512.png",
+			"type": "image/png",
+			"sizes": "512x512",
+			"purpose": "maskable"
+		}
+	]
+}

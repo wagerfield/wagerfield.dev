@@ -3,10 +3,11 @@
 		"blackbox",
 		"commitlint",
 		"esbuild",
+		"ghostty",
 		"lefthook",
 		"vercel",
 		"vitest",
 		"wagerfield",
-		"Yazi"
+		"yazi"
 	]
 }
