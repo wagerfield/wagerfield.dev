@@ -3,11 +3,13 @@
 		"blackbox",
 		"commitlint",
 		"esbuild",
+		"fontsource",
 		"ghostty",
 		"lefthook",
 		"vercel",
 		"vitest",
 		"wagerfield",
+		"wght",
 		"yazi"
 	]
 }
