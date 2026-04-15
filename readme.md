@@ -28,13 +28,14 @@ vercel link
 
 ## Inspiration
 
-- [Geist Design System - Vercel](https://vercel.com/geist/)
+- [Geist Design System](https://vercel.com/geist/)
 - [Blackbox AI](https://www.blackbox.ai/)
 - [Cursor Blog](https://cursor.com/blog/)
 
 ## Fonts
 
+- [Inter](https://rsms.me/inter)
 - [Geist](https://vercel.com/font)
-- [Inter](https://fonts.google.com/specimen/Inter)
-- [JetBrains Mono](https://www.jetbrains.com/lp/mono)
+- [IBM Plex Sans](https://www.ibm.com/plex/concept)
 - [IBM Plex Mono](https://mikeabbink.com/typefaces/ibm-plex-mono)
+- [JetBrains Mono](https://www.jetbrains.com/lp/mono)

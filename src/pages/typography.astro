@@ -1,0 +1,66 @@
+---
+import Layout from "../layouts/Layout.astro"
+import { fontFeatures } from "../content/typography"
+---
+
+<Layout title="Typography">
+	<main class="p-16">
+		<header>
+			<h2 class="mb-6 text-[2rem] font-semibold -tracking-[0.01em]">
+				Features
+			</h2>
+			<p>
+				Inter comes with many OpenType features which can be used to tailor
+				functionality and aesthetics to your specific needs. Some of these
+				features can be combined to form a great number of alternative
+				variations.
+			</p>
+			<p>altG16I</p>
+		</header>
+		<table>
+			<thead>
+				<th>Feature</th>
+				<th>Off</th>
+				<th>On</th>
+			</thead>
+			<tbody>
+				{
+					fontFeatures.map((feature) => (
+						<tr class="text-3xl">
+							<td>
+								<h3>
+									<a href={feature.href}>
+										<code>{feature.tag}</code>
+									</a>
+									<span>{feature.name}</span>
+								</h3>
+								<p>{feature.desc}</p>
+							</td>
+							<td>
+								{feature.off.map((line) => (
+									<p set:html={line} />
+								))}
+							</td>
+							<td>
+								{feature.on.map((line) => (
+									<p set:html={line} />
+								))}
+							</td>
+						</tr>
+					))
+				}
+			</tbody>
+		</table>
+	</main>
+</Layout>
+
+<style>
+	main {
+		background: color(display-p3 1 0.83 0.2);
+		color: rgb(0, 0, 17);
+	}
+
+	p :global(em) {
+		font-style: normal;
+	}
+</style>
